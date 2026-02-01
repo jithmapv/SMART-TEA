@@ -195,11 +195,11 @@ http://localhost:8000
 
 **Internal Supervisors (SLIIT):**
 - **Ms. Suriya Kumari** - Lecturer
-  - Email: suriya.k@sliit.lk
+  - Email: [suriya.k@sliit.lk](mailto:suriya.k@sliit.lk)
   - Location: SLIIT Matara
   
 - **Ms. Uthpala Samarakoon** - Senior Lecturer
-  - Email: uthpala.s@sliit.lk
+  - Email: [uthpala.s@sliit.lk](mailto:uthpala.s@sliit.lk)
   - Location: SLIIT Malabe
 
 **External Supervisors (Sri Lanka Telecom - Digital Lab):**
@@ -213,10 +213,10 @@ http://localhost:8000
 
 | Name | Student ID | Email | Role |
 |------|-----------|-------|------|
-| Wickramasinghe D.K.G.T.I | IT20213626 | thisaruimasha123@gmail.com | Team Member |
-| Salwathura S.R | IT20042660 | samodhsala88@gmail.com | Team Member |
-| De Silva D.K.T.J.S | IT20123154 | jayapahandesilva9@gmail.com | Team Member |
-| Vithanage J.H.P | IT20244866 | jithma.hpv@gmail.com | Team Member |
+| Wickramasinghe D.K.G.T.I | IT20213626 | [thisaruimasha123@gmail.com](mailto:thisaruimasha123@gmail.com) | Team Member |
+| Salwathura S.R | IT20042660 | [samodhsala88@gmail.com](mailto:samodhsala88@gmail.com) | Team Member |
+| De Silva D.K.T.J.S | IT20123154 | [jayapahandesilva9@gmail.com](mailto:jayapahandesilva9@gmail.com) | Team Member |
+| Vithanage J.H.P | IT20244866 | [jithma.hpv@gmail.com](mailto:jithma.hpv@gmail.com) | Team Member |
 
 ## 📚 Documentation
 
@@ -241,7 +241,7 @@ The following documents are available in the `/files` directory:
 ## 📧 Contact
 
 **Project Inquiries:**
-- Email: thisaruimasha123@gmail.com
+- Email: [thisaruimasha123@gmail.com](mailto:thisaruimasha123@gmail.com)
 
 **Institution:**
 - Sri Lanka Institute of Information Technology (SLIIT)
