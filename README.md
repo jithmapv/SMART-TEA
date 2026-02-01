@@ -229,10 +229,10 @@ The following documents are available in the `/files` directory:
 - **Final Presentation:** 2023_307.pptx
 
 ### Individual Reports
-- Wickramasinghe D.K.G.T.I: `IT20213626 Wickramasinghe D.K.G.T.I.pdf`
-- Salwathura S.R: `Salwathura S.R IT20042660.pdf`
-- De Silva D.K.T.J.S: `De Silva D.K.T.J.S IT20123154.pdf`
-- Vithanage J.H.P: `Vithanage J.H.P(IT20244866).pdf`
+- Wickramasinghe D.K.G.T.I: IT20213626 Wickramasinghe D.K.G.T.I.pdf
+- Salwathura S.R: Salwathura S.R IT20042660.pdf
+- De Silva D.K.T.J.S: De Silva D.K.T.J.S IT20123154.pdf
+- Vithanage J.H.P: Vithanage J.H.P(IT20244866).pdf
 
 ### Proposal Reports
 - Project Proposal Reports for all team members
