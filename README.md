@@ -6,17 +6,25 @@
 [![Machine Learning](https://img.shields.io/badge/Technology-Machine%20Learning-green.svg)]()
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
 
+<p align="center">
+  <img src="images/banner-images/banner-image-1.jpg" alt="SMART TEA Banner" width="600"/>
+</p>
+
 ## 📋 Table of Contents
-- [Overview](#overview)
-- [Core Prediction Systems](#core-prediction-systems)
-- [Features](#features)
-- [Technology Stack](#technology-stack)
-- [Research Context](#research-context)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Team](#team)
-- [Documentation](#documentation)
-- [Contact](#contact)
+- [Overview](#-overview)
+- [Core Prediction Systems](#-core-prediction-systems)
+- [Features](#-features)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Research Context](#-research-context)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Team](#-team)
+- [Documentation](#-documentation)
+- [Contributing](#-contributing)
+- [Contact](#-contact)
+- [License](#-license)
+- [Acknowledgments](#-acknowledgments)
 
 ## 🌟 Overview
 
@@ -116,6 +124,37 @@ Manages optimal inventory levels using advanced technology and data analysis. Th
 - Predictive analytics algorithms
 - Model training and validation frameworks
 - Performance monitoring systems
+
+## 📁 Project Structure
+
+```
+SMART-TEA/
+├── index.html                 # Main entry point for the web application
+├── README.md                  # Project documentation
+├── css/                       # Stylesheets
+│   ├── style.css              # Main styles
+│   ├── namari-color.css       # Color theme
+│   ├── animate.css            # Animation styles
+│   └── font-awesome.min.css   # Icon font styles
+├── js/                        # JavaScript files
+│   ├── site.js                # Custom site logic
+│   ├── jquery.1.8.3.min.js    # jQuery library
+│   ├── wow.min.js             # Scroll animations
+│   ├── featherlight.min.js    # Lightbox gallery
+│   └── ...                    # Other jQuery plugins
+├── images/                    # Image assets
+│   ├── banner-images/         # Hero banner images
+│   ├── gallery-images/        # Project gallery
+│   ├── gifs/                  # Animated graphics
+│   ├── OurTeam/               # Team member photos
+│   └── logo.png               # Project logo
+├── fonts/                     # Font files (Font Awesome)
+└── files/                     # Project documentation & reports
+    ├── SMART TEA *.pdf        # Research paper
+    ├── Status_Document.pdf    # Status document
+    ├── 2023_307.pptx          # Final presentation
+    └── *.pdf                  # Individual & proposal reports
+```
 
 ## 🔬 Research Context
 
@@ -223,20 +262,34 @@ http://localhost:8000
 The following documents are available in the `/files` directory:
 
 ### Project Documents
-- **Research Paper:** SMART TEA Churn, Trend, Inventory and Sales Prediction System Using Machine Learning.pdf
-- **Status Document:** Status_Document.pdf
-- **Topic Assessment Form:** TAF_TMP_23_307.pdf
-- **Final Presentation:** 2023_307.pptx
+- **Research Paper:** `SMART TEA Churn,Trend,Inventory and Sales Prediction Sytem Using Machine Learning.pdf`
+- **Status Document:** `Status_Document.pdf`
+- **Topic Assessment Form:** `TAF_TMP_23_307.pdf`
+- **Final Presentation:** `2023_307.pptx`
 
 ### Individual Reports
-- Wickramasinghe D.K.G.T.I: IT20213626 Wickramasinghe D.K.G.T.I.pdf
-- Salwathura S.R: Salwathura S.R IT20042660.pdf
-- De Silva D.K.T.J.S: De Silva D.K.T.J.S IT20123154.pdf
-- Vithanage J.H.P: Vithanage J.H.P(IT20244866).pdf
+- Wickramasinghe D.K.G.T.I: `IT20213626 Wickramasinghe D.K.G.T.I.pdf`
+- Salwathura S.R: `Salwathura S.R IT20042660.pdf`
+- De Silva D.K.T.J.S: `De Silva D.K.T.J.S IT20123154.pdf`
+- Vithanage J.H.P: `Vithanage J.H.P(IT20244866).pdf`
 
 ### Proposal Reports
-- Project Proposal Reports for all team members
-- Detailed research methodology and implementation plans
+- Vithanage J.H.P: `Project Proposal Report-Vithanage J.H.P.pdf`
+- De Silva D.K.T.J.S: `project Proposal report - De Silva D.K.T.J.S (IT20123154)docx.pdf`
+- Salwathura S.R: `project proposal report_Salwathura S.R.pdf`
+- Wickramasinghe D.K.G.T.I: `project propsal report_Wickramasinghe D.K.G.T.I.pdf`
+
+## 🤝 Contributing
+
+Contributions are welcome! If you'd like to contribute to this project:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m 'Add your feature'`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
+
+Please ensure your changes are consistent with the project's coding style and include appropriate documentation.
 
 ## 📧 Contact
 
